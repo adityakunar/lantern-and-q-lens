@@ -2,9 +2,9 @@
 
 *We built a tiny AI newsroom and hired a frontier model as its editor. Then we checked whether the editor earned its pay. It mostly didn't. The real bug was the writer.*
 
-The quote checker said 44 out of 44.
+Eight AI newsrooms covered the same week of news. Each one sent out reporters, and each reporter came back with quotes. Before a word of the note was written, plain code checked every quote against a saved copy of its source page.
 
-Every quote the reporters filed for the Opus 5.5 run matched its source page, word for word. Plain code checked each one against a saved copy of the page. Then the judge read the finished note. It listed claims that no reporter had ever checked: benchmark numbers, a model's lineage, incident figures, open weights promised "after safety work". They sat in the same calm voice as the checked facts.
+For the newsroom run by Opus 5.5, the quote checker said 44 out of 44. Every quote matched its page, word for word. Then the judge read the finished note. It listed claims that no reporter had ever checked: benchmark numbers, a model's lineage, incident figures, open weights promised "after safety work". They sat in the same calm voice as the checked facts.
 
 That note was the human reader's favourite of the eight. It also made things up.
 
