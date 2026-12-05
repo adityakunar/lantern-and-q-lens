@@ -15,10 +15,10 @@ Cells vary only the lead and the editor (advisor); reporters and judge are the s
   7 Opus   8 Fable
 Every cell reads the same snapshot of the web (pages fetched once, searches run once).
 
-  ./run.sh collect        # collect the last 7 days of items with Q Lens's collect.py (no API key)
-  ./run.sh all            # snapshot (once) + round 1 (8 cells) + judge + labelling page
+  ./run.sh collect        # freeze the last 7 days of items with Q Lens's collect.py (no API key)
+  ./run.sh study          # snapshot (once) + round 1 (8 cells) + judge + labelling page
   ./run.sh repeat 2 5 6   # second run of chosen cells (after round 1)
-  ./run.sh page           # rebuild the labelling page
+  ./run.sh label          # open the labelling page
   ./run.sh score [FILE]   # results with your labels (default ~/Downloads/newsroom-labels.json)
   python3 newsroom.py check   # dry run, no API calls
 """
