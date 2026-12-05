@@ -27,3 +27,6 @@ claude-lock.json
 .env.*
 *.key
 *.pem
+
+# Study runs (pages, labels, notes)
+/deep-dish/*/out/
