@@ -6,7 +6,7 @@ Eight AI newsrooms covered the same week of news. Each one sent out reporters, a
 
 For the newsroom run by Opus 5.5, the quote checker said 44 out of 44. Every quote matched its page, word for word. Then the judge read the finished note. It listed claims that no reporter had ever checked: benchmark numbers, a model's lineage, incident figures, open weights promised "after safety work". They sat in the same calm voice as the checked facts.
 
-That note was the human reader's favourite of the eight. It also made things up.
+That note was the human reader's favourite of the eight. It also printed claims nobody had checked, and some of them were wrong.
 
 This page is for you if an agent writes something people will trust: a digest, a report, a summary. It gives you:
 
